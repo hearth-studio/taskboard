@@ -6,12 +6,14 @@
 
 A shared to-do list for Discord servers. Add tasks, claim them, mark them done, and keep a live board in a channel that updates itself: In progress, To do and Done recently. Good for mod teams, clans, projects and study groups.
 
+**[Add taskboard to your server](https://discord.com/oauth2/authorize?client_id=1580802584665399398)**
+
 Built with discord.js v14 and TypeScript.
 
 ## Run it
 
 1. `npm install`
-2. Copy `.env.example` to `.env` and fill in `DISCORD_TOKEN` and `CLIENT_ID` (and `GUILD_ID` for a test server).
+2. Copy the bot token (Developer Portal → Bot → Reset Token), then run `scripts/setup-env.sh` to write `.env`. Or copy `.env.example` to `.env` and fill it in by hand.
 3. `npm run deploy` registers commands.
 4. `npm run dev` starts the bot with auto-reload.
 
